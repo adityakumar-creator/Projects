@@ -1,7 +1,7 @@
 import numpy as np
 import pickle
 import streamlit as st
-import scikit-learn
+import sklearn
 
 # Loading the saved models (using relative paths for portability)
 diabetes_loaded_model = pickle.load(open('diabetes_trained_model.sav', 'rb'))
